@@ -1,0 +1,8 @@
+services:
+  quickorder-api:
+    build: .
+    container_name: quickorder-api
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./db.json:/app/db.json

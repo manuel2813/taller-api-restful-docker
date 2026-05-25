@@ -1,0 +1,49 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "José Espíritu",
+      "email": "josé@gmail.com",
+      "rol": "cliente"
+    },
+    {
+      "id": 2,
+      "nombre": "Tevis León",
+      "email": "tevis@gmail.com",
+      "rol": "cliente"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Bubble tea",
+      "precio": 8.5,
+      "stock": 20
+    },
+    {
+      "id": 2,
+      "nombre": "Sandwich de pollo",
+      "precio": 10.0,
+      "stock": 15
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "productoId": 2,
+      "cantidad": 1,
+      "estado": "pendiente",
+      "total": 10.0
+    }
+  ],
+  "pagos": [
+    {
+      "id": 1,
+      "pedidoId": 1,
+      "monto": 10.0,
+      "metodo": "yape",
+      "estado": "pagado"
+    }
+  ]
+}
